@@ -1,4 +1,4 @@
-<p align="center"><img src="header.svg" alt="Ridikxs" width="100%"></p>
+<p align="center"><img src="cat.svg" alt="Ridikxs" width="100%"></p>
 
 ### Что я делаю
 
