@@ -5,8 +5,6 @@
 🔔 **[Hubby](https://github.com/hubby-app/hubby)**: напоминалки для мужей. Жена может добавить дело сама.
 Сайт, Windows, Android и бот в Telegram, шесть языков. [Попробовать](https://hubby.rovex.cc/?from=github)
 
-🛠️ **[tampermonkey-scripts](https://github.com/Ridikxs/tampermonkey-scripts)**: почти 50 скриптов для работы в поддержке: таймеры, заметки, проверки, подсветка чата.
-
 ### На чём
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-1b0d3f?style=for-the-badge&logo=javascript&logoColor=f7df1e)
