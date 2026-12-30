@@ -2,7 +2,7 @@
 
 ### Что я делаю
 
-🔔 **[Hubby](https://github.com/hubby-app/hubby)**: напоминалки для мужей. Жена может добавить дело сама.
+🔔 **[Hubby](https://github.com/roridix/hubby)**: напоминалки для мужей. Жена может добавить дело сама.
 Сайт, Windows, Android и бот в Telegram, шесть языков. [Попробовать](https://hubby.rovex.cc/?from=github)
 
 ### На чём
